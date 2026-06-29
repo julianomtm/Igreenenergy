@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="lenis">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iGreen Energy | Economia na sua Conta de energia</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Poupe todo mês na sua fatura de energia sem investir em placas ou obras. Ativação 100% digital, sem taxa de adesão e sem fidelidade.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="iGreen Energy">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="iGreen Energy | Economia direto na sua fatura">
+    <meta property="og:description" content="Reduza o valor da sua fatura de energia sem gastar com placas solares ou obras. 100% digital e gratuito.">
+    <meta property="og:image" content="assets/solar_farm_bg.png">
+    
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Lenis Smooth Scroll CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://voceigreen.com.br/wp-content/uploads/2025/05/cropped-favicon_0-32x32.png" sizes="32x32">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <img src="https://voceigreen.com.br/wp-content/uploads/2025/04/iGreenEnergy.png" alt="iGreen Energy Logo" class="logo-img">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+                    <li><a href="#como-funciona" class="nav-link">Como Funciona</a></li>
+                    <li><a href="#simulador" class="nav-link">Simular Economia</a></li>
+                    <li><a href="#faq" class="nav-link">Dúvidas</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="https://wa.me/5548998204928" target="_blank" class="btn btn-whatsapp-header">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Seja Cliente</span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg" style="background-image: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.8) 100%), url('assets/solar_farm_bg.png');"></div>
+        <div class="container hero-container">
+            <!-- Coluna Esquerda: Texto + Vídeo -->
+            <div class="hero-left">
+                <span class="hero-tag"><i class="fas fa-bolt"></i> Economia 100% Digital e Sem Obras</span>
+                <h1 class="hero-title">
+                    Economize <span>na fatura de energia</span> sem investir em placas ou reformas!
+                </h1>
+                <p class="hero-subtitle">
+                    Ativação simples em 5 minutos. Zero taxa de adesão, sem contrato de fidelidade e com energia 100% limpa injetada direto pela sua distribuidora local.
+                </p>
+                
+                <!-- Placeholder de Vídeo do YouTube -->
+                <div class="video-container-wrapper">
+                    <!-- INÍCIO DO PLACEHOLDER DO VÍDEO DO YOUTUBE -->
+                    <div class="video-placeholder" id="youtube-video-placeholder" style="cursor: pointer;">
+                        <div id="video-container" style="width: 100%; height: 100%;"></div>
+                        <div class="video-placeholder-overlay">
+                            <div class="play-button">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <span class="video-placeholder-text">Assista e Entenda Como Funciona a Assinatura Solar</span>
+                        </div>
+                        <!-- Caso queira incorporar o vídeo do YouTube diretamente, substitua o bloco acima pelo código de iframe fornecido pelo YouTube, por exemplo:
+                        <iframe
+                        width="100%"
+                        height="100%"
+                        src="https://www.youtube.com/embed/Ma8QN7x_d-E"
+                        title="YouTube video player"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                        -->
+                    </div>
+                    <!-- FIM DO PLACEHOLDER DO VÍDEO DO YOUTUBE -->
+                </div>
+            </div>
+            
+            <!-- Coluna Direita: Formulário de Conversão -->
+            <div class="hero-right">
+                <div class="form-card">
+                    <div class="form-header">
+                        <h3>Simular Minha Economia</h3>
+                        <p>Preencha os dados abaixo para receber sua análise de desconto gratuita em minutos.</p>
+                    </div>
+                    
+                    <!-- INÍCIO DO PLACEHOLDER DO FORMULÁRIO DO KOMMO -->
+                    <div id="kommo-form-container">
+                        <!-- 
+                            DICA DE INTEGRAÇÃO DO KOMMO:
+                            Para integrar seu formulário do Kommo, substitua todo o formulário abaixo (da tag <form> até </form>)
+                            pelo código HTML/JS fornecido pelo painel do seu Kommo.
+                        -->
+                        <form id="simulated-lead-form" class="lead-form">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Nome Completo</label>
+                                <input type="text" id="name" name="name" placeholder="Ex: Pedro Santos" required autocomplete="name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp com DDD</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ex: (48) 99999-9999" required autocomplete="tel">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="Ex: pedro@email.com" required autocomplete="email">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bill-value"><i class="fas fa-dollar-sign"></i> Valor da Conta (Média)</label>
+                                    <select id="bill-value" name="bill_value" required>
+                                        <option value="" disabled selected>Selecione...</option>
+                                        <option value="Até R$ 150">Até R$ 150</option>
+                                        <option value="R$ 150 a R$ 300">R$ 150 a R$ 300</option>
+                                        <option value="R$ 300 a R$ 500">R$ 300 a R$ 500</option>
+                                        <option value="R$ 500 a R$ 1.000">R$ 500 a R$ 1.000</option>
+                                        <option value="Acima de R$ 1.000">Acima de R$ 1.000</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="account-type"><i class="fas fa-building"></i> Tipo de Conta</label>
+                                    <select id="account-type" name="account_type" required>
+                                        <option value="" disabled selected>Selecione...</option>
+                                        <option value="Residencial (Pessoa Física)">Residencial</option>
+                                        <option value="Comercial (CNPJ)">Comercial</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-submit-form">
+                                <span>QUERO ECONOMIZAR AGORA</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                            
+                            <p class="form-footer-note">
+                                <i class="fas fa-lock"></i> Seus dados estão 100% protegidos pela LGPD.
+                            </p>
+                        </form>
+                    </div>
+                    <!-- FIM DO PLACEHOLDER DO FORMULÁRIO DO KOMMO -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-tag">VANTAGENS EXCLUSIVAS</span>
+                <h2 class="section-title">Por que se cadastrar na iGreen Energy para receber descontos?</h2>
+                <p class="section-subtitle">
+                    Você ganha desconto real todos os meses na fatura de energia, ajuda o planeta e não gasta nada por isso.
+                </p>
+            </div>
+            
+            <div class="benefits-grid">
+                <!-- Benefício 1 -->
+                <div class="benefit-card" data-aos="fade-up">
+                    <div class="benefit-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h3>Sem Investimento ou Obras</h3>
+                    <p>Esqueça financiamentos caros ou reformas no telhado. Você não compra placas solares; nós apenas direcionamos créditos de energia solar limpa para a sua distribuidora local.</p>
+                </div>
+                
+                <!-- Benefício 2 -->
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Economia Mensal Garantida</h3>
+                    <p>Desconto direto na fatura de energia consumida todo mês. Economia garantida em contrato para você investir no que realmente importa na sua casa ou empresa.</p>
+                </div>
+                
+                <!-- Benefício 3 -->
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-icon">
+                        <i class="fas fa-unlink"></i>
+                    </div>
+                    <h3>Zero Fidelidade</h3>
+                    <p>Liberdade total para você. Nosso modelo é baseado na satisfação do cliente. Se quiser voltar ao modelo tradicional da distribuidora, você pode solicitar a qualquer momento, sem multas.</p>
+                </div>
+                
+                <!-- Benefício 4 -->
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Clube de Benefícios</h3>
+                    <p>Clientes iGreen contam com um portal exclusivo de cupons e descontos em mais de 30 mil estabelecimentos parceiros como farmácias, mercados, lojas de varejo e lazer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON & SIMULATOR SECTION -->
+    <section class="simulator" id="simulador">
+        <div class="container simulator-container">
+            <div class="simulator-left">
+                <span class="section-tag">SIMULAÇÃO DE ECONOMIA</span>
+                <h2 class="section-title">Veja o seu potencial de economia anual</h2>
+                <p class="section-subtitle">
+                    Arraste a barra para selecionar o valor médio da sua conta de luz atual e veja quanto você economizará por ano apenas mudando para a assinatura de energia iGreen.
+                </p>
+                
+                <div class="range-selector">
+                    <div class="range-header">
+                        <span>Valor da sua Conta Mensal:</span>
+                        <span class="range-display" id="bill-display">R$ 500</span>
+                    </div>
+                    <input type="range" id="bill-range" min="150" max="5000" step="50" value="500" class="custom-range">
+                    <div class="range-labels">
+                        <span>R$ 150</span>
+                        <span>R$ 5.000</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="simulator-right">
+                <div class="comparison-card">
+                    <div class="comparison-row">
+                        <div class="comparison-item normal">
+                            <span class="comp-label">Sem iGreen Energy</span>
+                            <div class="comp-value" id="comp-original">R$ 500,00</div>
+                            <p class="comp-desc">Valor integral pago mensalmente à sua distribuidora local.</p>
+                        </div>
+                        <div class="comparison-item igreen">
+                            <span class="comp-label">Com iGreen Energy</span>
+                            <div class="comp-value-green" id="comp-discounted">R$ 425,00</div>
+                            <p class="comp-desc">Sua conta reduzida com os créditos de energia solar injetados.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="divider"></div>
+                    
+                    <div class="savings-box">
+                        <span class="savings-label">SUA ECONOMIA ESTIMADA POR ANO</span>
+                        <div class="savings-value" id="savings-annual">R$ 900,00</div>
+                        <div class="environmental-impact">
+                            <i class="fas fa-leaf"></i>
+                            <span id="trees-saved">Equivale a 6 árvores plantadas por ano</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#inicio" class="btn btn-cta-simulator">
+                        <span>GARANTIR MINHA ECONOMIA</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-tag">COMO FUNCIONA</span>
+                <h2 class="section-title">O processo é simples, rápido e 100% digital</h2>
+                <p class="section-subtitle">
+                    Você não precisa se preocupar com nada. A transição é silenciosa e sem cortes de luz.
+                </p>
+            </div>
+            
+            <div class="steps-timeline">
+                <!-- Passo 1 -->
+                <div class="step-item" data-aos="fade-right">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Preencha o formulário</h3>
+                        <p>Insira seus dados básicos e informe a média da sua conta de luz acima no topo da página. Isso nos permite identificar a sua distribuidora.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 2 -->
+                <div class="step-item" data-aos="fade-right" data-aos-delay="100">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Análise de consumo</h3>
+                        <p>Nossa equipe faz uma análise técnica de forma rápida e 100% gratuita para certificar a sua viabilidade de recebimento de créditos.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 3 -->
+                <div class="step-item" data-aos="fade-right" data-aos-delay="200">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Conexão à rede limpa</h3>
+                        <p>Assinamos o termo de adesão digital. A partir disso, as nossas usinas solares passam a injetar créditos de energia limpa diretamente para a sua distribuidora.</p>
+                    </div>
+                </div>
+                
+                <!-- Passo 4 -->
+                <div class="step-item" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Comece a economizar</h3>
+                        <p>Você continua recebendo sua energia pelos cabos normais da distribuidora local, mas com a linha de créditos deduzindo o valor total da sua fatura todo mês.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq" id="faq">
+        <div class="container faq-container">
+            <div class="faq-left">
+                <span class="section-tag">TIRE SUAS DÚVIDAS</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-subtitle">
+                    Ainda tem dúvidas sobre como funciona a iGreen? Veja as respostas para as perguntas mais comuns dos nossos clientes.
+                </p>
+                <div class="faq-support-box">
+                    <h4>Ainda precisa de ajuda?</h4>
+                    <p>Converse diretamente com um especialista via WhatsApp para tirar dúvidas específicas sobre a sua fatura.</p>
+                    <a href="https://wa.me/5548998204928" target="_blank" class="btn btn-whatsapp-support">
+                        <i class="fab fa-whatsapp"></i> Falar com Especialista
+                    </a>
+                </div>
+            </div>
+            
+            <div class="faq-right">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como é possível economizar na fatura de energia sem comprar placas solares?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Isso ocorre por meio do modelo de <strong>Geração Compartilhada</strong>, regulamentado pela ANEL (Agência Nacional de Energia Elétrica). Nós produzimos a energia limpa em nossas grandes usinas solares parceiras e injetamos essa energia diretamente na rede de transmissão da distribuidora que atende a sua região. A distribuidora converte essa energia injetada em créditos que são descontados do seu consumo mensal, repassando o desconto diretamente para você.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Existe alguma taxa de cancelamento ou contrato de fidelidade?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Não! A iGreen Energy não cobra taxa de adesão, mensalidade fixa ou taxa de cancelamento. Nosso modelo de assinatura funciona de forma transparente: você paga apenas pela energia consumida com o desconto aplicado. Se por qualquer motivo você decidir cancelar a sua assinatura, pode solicitar o desligamento sem qualquer multa. O prazo de desligamento segue o cronograma de faturamento da distribuidora (geralmente entre 60 e 90 dias úteis para processamento pela concessionária).
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>A distribuidora local continuará responsável pela entrega da minha energia?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Sim, com certeza. A infraestrutura de postes, fiação, transformadores e relógio medidor continua sendo de propriedade e responsabilidade da distribuidora local da sua região (como Cemig, Enel, Neoenergia, etc.). Ela continua responsável por entregar a eletricidade fisicamente na sua casa e por fazer a manutenção da rede em caso de queda de luz. Você apenas consome os créditos financeiros gerados pela iGreen.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>O desconto também funciona para casas alugadas ou apartamentos?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Sim! Como não requer nenhuma instalação de equipamentos ou obras físicas no imóvel, funciona perfeitamente para apartamentos, casas e estabelecimentos comerciais alugados ou próprios. O único requisito é que a conta de energia da distribuidora esteja sob a titularidade do CPF ou CNPJ da pessoa que deseja assinar o benefício.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como eu pago a minha conta de energia com desconto?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            O processo de faturamento pode variar conforme o modelo de faturamento da sua distribuidora local. Na maioria dos casos, você receberá a conta da distribuidora local apenas com o valor mínimo de conexão/taxa de iluminação pública e impostos obrigatórios, e uma fatura da iGreen referente à energia consumida com o desconto aplicado. Somando as faturas, o custo total será sempre inferior ao que você pagaria se não estivesse usando a assinatura solar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-logo-box">
+                    <img src="https://voceigreen.com.br/wp-content/uploads/2025/04/iGreenEnergy.png" alt="iGreen Energy Logo" class="footer-logo">
+                    <p>Sustentabilidade e economia real, gerando valor para o seu bolso e para o planeta.</p>
+                </div>
+                
+                <div class="footer-links-box">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#beneficios">Benefícios</a></li>
+                        <li><a href="#como-funciona">Como Funciona</a></li>
+                        <li><a href="#simulador">Simular</a></li>
+                        <li><a href="#faq">Dúvidas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact-box">
+                    <h4>Contato e Suporte</h4>
+                    <p><i class="fas fa-phone-alt"></i> (48) 99820-4928</p>
+                    <p><i class="fas fa-envelope"></i> julianomtm@outlook.com</p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/juliano_igreen" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5548998204928" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 iGreen Energy. Todos os direitos reservados. Licenciado para iGreen Energy Solar por Assinatura.</p>
+                <p class="footer-disclaimer">A iGreen Energy é uma plataforma facilitadora que atua na intermediação de créditos de energia limpa (Geração Distribuída). A distribuição física da energia e a manutenção da infraestrutura de rede são de responsabilidade da concessionária de energia local.</p>
+                <div class="footer-legal">
+                    <a href="#">Termos de Uso</a>
+                    <span class="dot"></span>
+                    <a href="#">Políticas de Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/5548998204928?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20desconto%20na%20fatura%20de%20energia." target="_blank" class="float-whatsapp" aria-label="Falar conosco no WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="tooltip-whatsapp">Fale Conosco</span>
+    </a>
+
+    <!-- Lenis Smooth Scroll Script -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
